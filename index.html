@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
     <header>
-        <h1>All BreakFast</h1>
-        <h3>"Don't need reason, don't need time"</h3>
+        <img src="logo.png" alt="logo not found">
         <nav class="navbar">
             <a href="#inicio">Inicio</a>
             <a href="#menu">Menu</a>
@@ -18,15 +18,18 @@
     </header>
     <main>
         <section id="inicio">
-        <h2>Quienes somos?</h2>
-        <p>
-            Somos un restaurante creado para quienes creen que el desayuno es mucho más que la primera comida del día. Nacimos con una idea simple: 
-            los mejores sabores no deberían tener horario. Por eso nos especializamos exclusivamente en desayunos, preparados con ingredientes de 
-            calidad, pasión y el deseo de brindar momentos memorables a cada cliente. Nuestra identidad gira alrededor de una convicción que nos distingue: 
-            si el desayuno es la comida más importante y deliciosa del día, entonces debería estar disponible a cualquier hora. Aquí, los desayunos 
-            no son una sección del menú, son nuestra razón de ser. Las 24 horas del día, los 7 días de la semana, trabajamos para que cada visita sea
-            una experiencia llena de sabor, calidez y tradición.
-        </p>
+            <div id="texto">
+                <h2>Quienes somos?</h2>
+                <p>
+                    Somos un restaurante creado para quienes creen que el desayuno es mucho más que la primera comida del día. Nacimos con una idea simple: 
+                    los mejores sabores no deberían tener horario. Por eso nos especializamos exclusivamente en desayunos, preparados con ingredientes de 
+                    calidad, pasión y el deseo de brindar momentos memorables a cada cliente. Nuestra identidad gira alrededor de una convicción que nos distingue: 
+                    si el desayuno es la comida más importante y deliciosa del día, entonces debería estar disponible a cualquier hora. Aquí, los desayunos 
+                    no son una sección del menú, son nuestra razón de ser. Las 24 horas del día, los 7 días de la semana, trabajamos para que cada visita sea
+                    una experiencia llena de sabor, calidez y tradición.
+                </p>
+            </div>
+        <img src="restaurante.png" alt="restaurante.png">
         </section>
         <section id="menu">
             <h2>Nuestro Menu</h2>
@@ -37,33 +40,54 @@
                     <th>precio</th>
                 </tr>
                 <tr>
-                    <td>Cheesecake Dream Pancakes</td>
-                    <td>Esponjosos panqueques inspirados en el sabor de un cheesecake, cubiertos con crema dulce y el toque perfecto para comenzar el día con algo inolvidable.</td>
-                    <td>Q49.99</td>
+                    <td class="desayuno">
+                        <img src="panqueuqes.jpg" alt="panqueques.jpg">
+                        <div class="texto">
+                            Cheesecake Dream Pancakes
+                        </div>
+                    </td>
+                    <td class="descripcion">Esponjosos panqueques inspirados en el sabor de un cheesecake, cubiertos con crema dulce y el toque perfecto para comenzar el día con algo inolvidable.</td>
+                    <td class="precio">Q49.99</td>
                 </tr>
                 <tr>
-                    <td>Ultimate Breakfast Burrito</td>
-                    <td>Tortilla de harina grande rellena de frijoles volteados, huevo, jamón, queso mozzarella y pepper jack, sour cream, cebolla, tomate y arroz. Un desayuno completo envuelto en pura felicidad.</td>
-                    <td>Q59.99</td>
+                    <td class="desayuno">
+                        <img src="burrito.jpg" alt="burrito.jpg">
+                        <div class="texto">
+                            Ultimate breakfast Burrito
+                        </div>
+                    </td>
+                    <td class="descripcion">Tortilla de harina grande rellena de frijoles volteados, huevo, jamón, queso mozzarella y pepper jack, sour cream, cebolla, tomate y arroz. Un desayuno completo envuelto en pura felicidad.</td>
+                    <td class="precio">Q59.99</td>
                 </tr>
                 <tr>
-                    <td>Ranchero Breakfast Pizza</td>
-                    <td>Crujiente pizza de desayuno cubierta con huevo, chorizo, frijoles volteados, abundante queso derretido y nuestra deliciosa salsa ranchera.</td>
-                    <td>Q74.99</td>
+                    <td class="desayuno">
+                        <img src="pizza.jpg" alt="pizza.jpg">
+                        <div class="texto">
+                            Ranchero Breakfast Pizza
+                        </div>
+                    </td>
+                    <td class="descripcion">Crujiente pizza de desayuno cubierta con huevo, chorizo, frijoles volteados, abundante queso derretido y nuestra deliciosa salsa ranchera.</td>
+                    <td class="precio">Q74.99</td>
                 </tr>
                 <tr>
-                    <td>The Grand Breakfast</td>
-                    <td>Huevos al gusto, frijoles volteados, hash browns, plátanos fritos, tocino, salchicha, salsa ranchera y un panqueque. El desayuno definitivo para los verdaderos amantes del desayuno.</td>
-                    <td>Q89.99</td>
+                    <td class="desayuno">
+                        <img src="desayuno.jpg" alt="desayuno.jpg">
+                        <div class="texto">
+                            The Grand Breakfast
+                        </div>
+                    </td>
+                    <td class="descripcion">Huevos al gusto, frijoles volteados, hash browns, plátanos fritos, tocino, salchicha, salsa ranchera y un panqueque. El desayuno definitivo para los verdaderos amantes del desayuno.</td>
+                    <td class="precio">Q89.99</td>
                 </tr>
             </table>
         </section>
         <section id="ubicacion">
             <h2>Nuestras Ubicaciones</h2>
+            <p>Encuéntranos en cualquiera de nuestras sucursales y disfruta del desayuno a cualquier hora del día.</p>
             <iframe class="mapa" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1975485.9760222759!2d-92.46230811572694!3d14.74811355949548!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8589a1c699333e47%3A0xd5659287f255f15f!2sIntecap%20Centro%20de%20Capacitaci%C3%B3n%20Guatemala%201!5e0!3m2!1ses-419!2sgt!4v1787107903557!5m2!1ses-419!2sgt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
         </section>
         <section id="orden">
-            <h2>haz tu pedido</h2>
+            <h2>Haz tu pedido</h2>
             <ol id="instrucciones">
                 <li id="pasos">Elige tu desayuno</li>
                 <li id="pasos">Completa tu informacion y direccion de entrega</li>
